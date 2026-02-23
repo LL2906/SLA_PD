@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mājaslapa</title>
+
+    <!-- bootstraps -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Playfair+Display&display=swap" rel="stylesheet">
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- headers -->
+    <header id="headers" class="d-flex flex-wrap justify-content-center py-3 mb-4 border-bottom">
+        <span class="fs-4 me-md-auto">Tīmekļa lapa</span>
+
+        <ul class="nav nav-pills">
+            <li class="nav-item"><a href="#headers" class="btn btn-warning rounded-pill px-3">Sākums</a></li>
+            <li class="nav-item"><a href="#hanging-icons" class="btn btn-warning rounded-pill px-3">Prasmes</a></li>
+            <li class="nav-item"><a href="#myCarousel" class="btn btn-warning rounded-pill px-3">Intereses</a></li>
+            <li class="nav-item"><a href="#hero" class="btn btn-warning rounded-pill px-3">Pieredze</a></li>
+            <li class="nav-item"><a href="#footer" class="btn btn-warning rounded-pill px-3">Beigas</a></li>
+        </ul>
+    </header>
+
+
+    <!-- hanging icons, prasmes -->
+<section id="hanging-icons" class="px-4 py-5">
+    <h2 class="display-5 fw-bold border-bottom pb-2">Prasmes</h2>
+
+    <div class="row g-4 py-5 row-cols-1 row-cols-lg-4">
+
+        <div class="col d-flex align-items-start">
+            <img src="matematikas_ikona.png" width="30" height="30" class="me-3">
+            <div>
+                <h3 class="fs-4">Labas zināšanas matemātikā</h3>
+                <p>Spēju ātri un precīzi risināt dažādus uzdevumus. Esmu piedalījusies matemātikas olimpiādēs.</p>
+            </div>
+        </div>
+
+        <div class="col d-flex align-items-start">
+            <img src="valodas_ikona.png" width="30" height="30" class="me-3">
+            <div>
+                <h3 class="fs-4">Angļu valodas prasmes</h3>
+                <p>Spēju brīvi lasīt, rakstīt un sazināties angļu valodā.</p>
+            </div>
+        </div>
+
+        <div class="col d-flex align-items-start">
+            <img src="otas_ikona.png" width="30" height="30" class="me-3">
+            <div>
+                <h3 class="fs-4">Zīmēšanas prasmes</h3>
+                <p>Spēju radoši un precīzi attēlot idejas vizuālā veidā.</p>
+            </div>
+        </div>
+
+        <div class="col d-flex align-items-start">
+            <img src="muzikas_nots.png" width="30" height="30" class="me-3">
+            <div>
+                <h3 class="fs-4">Mūzikas prasmes</h3>
+                <p>Izprotu ritmu un melodiju. Esmu pabeigusi mūzikas skolu un māku spēlēt klavieres.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- intereses, carousel -->
+    <div id="myCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="klavieres_attels.avif" class="d-block w-100">
+                <div class="carousel-caption">
+                    <h1 class="display-6 fw-bold">Intereses</h1>
+                    <p>Spēlēt klavieres</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="hiking.jpeg" class="d-block w-100">
+                <div class="carousel-caption">
+                    <h1 class="display-6 fw-bold">Intereses</h1>
+                    <p>Pārgājieni</p>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <img src="gramatas_lasit.avif" class="d-block w-100">
+                <div class="carousel-caption">
+                    <h1 class="display-6 fw-bold">Intereses</h1>
+                    <p>Grāmatu lasīšana</p>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+
+
+    <!-- pieredze -->
+    <section id="hero" class="text-center py-5">
+        <h1 class="display-5 fw-bold">Pieredze</h1>
+        <div class="col-lg-6 mx-auto">
+            <p class="lead">
+                Esmu piedalījies skolas pulciņos, tostarp Eko skolā un skolas pašpārvaldē,
+                kur attīstīju atbildību un sadarbības prasmes. Tāpat esmu pabeidzis mūzikas
+                skolu, apgūstot klavierspēli, kas palīdzēja attīstīt disciplīnu un radošumu.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- footers, beigas -->
+    <footer id="footer" class="d-flex flex-wrap justify-content-between align-items-center py-4 border-top">
+
+        <span class="text-muted">© 2026 Company, Inc</span>
+
+        <div>
+            <a href="https://www.instagram.com/salaspils1vsk/">
+                <img src="instagram_icon.png" width="36" height="36">
+            </a>
+
+            <a href="https://www.facebook.com/salaspils1vsk/?locale=lv_LV" class="ms-3">
+                <img src="facebook_icon.png" width="36" height="36">
+            </a>
+        </div>
+
+    </footer>
+
+</div>
+
+</body>
+</html>
